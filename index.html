@@ -7,10 +7,55 @@
   <meta name="description" content="PT Cendekia Gurindam Bertuah: Jasa Pengembangan Website & Software, Desain Grafis & Video Editing, Bimbingan Skripsi & Tugas Akhir, Pengerjaan Tugas IT & Coding, Machine Learning & Analisis Data, serta Pelatihan IT Professional." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Ornamen Melayu (symbol SVG) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- Awan Larat: sudut bingkai sulur -->
+      <symbol id="awan-larat" viewBox="0 0 120 120">
+        <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M6 6H114"/><path d="M6 6V114"/>
+          <path d="M16 16H78c18 0 26 14 18 24-6 8-18 5-17-3 1-6 9-7 11-2"/>
+          <path d="M16 16V78c0 18 14 26 24 18 8-6 5-18-3-17-6 1-7 9-2 11"/>
+          <path d="M40 30c8 2 12 8 10 14M30 40c2 8 8 12 14 10"/>
+        </g>
+        <path d="M16 16c14 2 26 12 30 30-18-4-28-16-30-30Z" fill="currentColor"/>
+        <circle cx="58" cy="58" r="4" fill="currentColor"/>
+        <path d="M72 50l4 4-4 4-4-4zM50 72l4 4-4 4-4-4z" fill="currentColor"/>
+      </symbol>
+      <!-- Tampuk Manggis / bintang 8 -->
+      <symbol id="tampuk" viewBox="0 0 24 24">
+        <rect x="5" y="5" width="14" height="14" fill="currentColor"/>
+        <rect x="5" y="5" width="14" height="14" fill="currentColor" transform="rotate(45 12 12)"/>
+        <circle cx="12" cy="12" r="3.2" style="fill:var(--tampuk-core,#8E1B2C)"/>
+      </symbol>
+      <!-- Rumah Melayu Riau (Selaso Jatuh Kembar) dengan Selembayung -->
+      <symbol id="rumah-melayu" viewBox="0 0 400 220">
+        <g fill="currentColor">
+          <path d="M200 48C188 30 176 20 158 14M200 48C212 30 224 20 242 14" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="156" cy="13" r="6"/><circle cx="244" cy="13" r="6"/>
+          <path d="M200 42 332 120H68Z"/>
+          <path d="M70 120Q50 118 40 102Q56 112 76 110ZM330 120Q350 118 360 102Q344 112 324 110Z"/>
+          <path d="M56 134 98 114H302L344 134Z"/>
+          <path d="M60 134h280v5H60z"/>
+          <path d="M60 139l7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8z"/>
+          <rect x="88" y="146" width="224" height="32" opacity=".7"/>
+          <rect x="68" y="178" width="264" height="9"/>
+          <path d="M82 187v30M124 187v30M166 187v30M234 187v30M276 187v30M318 187v30" stroke="currentColor" stroke-width="6"/>
+          <path d="M188 187 176 217M212 187l12 30M182 197h36M179 207h42" stroke="currentColor" stroke-width="3.5" fill="none"/>
+        </g>
+        <g style="fill:var(--rumah-window,#FFF8EA)">
+          <path d="M104 176v-18a8 8 0 0 1 16 0v18zM136 176v-18a8 8 0 0 1 16 0v18zM248 176v-18a8 8 0 0 1 16 0v18zM280 176v-18a8 8 0 0 1 16 0v18z"/>
+          <path d="M190 176v-22a10 10 0 0 1 20 0v22z"/>
+          <path d="M200 70l10 10-10 10-10-10z"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
   <div class="bg-pattern"></div>
   <div class="bg-glow glow-1"></div>
   <div class="bg-glow glow-2"></div>
@@ -21,7 +66,7 @@
     <div class="container nav-inner">
       <a href="#beranda" class="logo" data-page="beranda">
         <span class="logo-mark">
-          <svg viewBox="0 0 32 32" fill="none"><path d="M16 4 6 10v12l10 6 10-6V10L16 4Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M11 13l5 3 5-3M16 16v7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 9C14 6 11.5 4.5 8 4M16 9c2-3 4.5-4.5 8-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 21 16 10l11 11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20v7h14v-7" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 15l2 2-2 2-2-2z" fill="currentColor"/></svg>
         </span>
         <span class="logo-text">Cendekia<b>Bertuah</b></span>
       </a>
@@ -42,6 +87,8 @@
   <!-- PAGE: BERANDA -->
   <div class="page active" data-page-view="beranda">
     <section class="hero">
+      <svg class="hero-corner hc-tl" aria-hidden="true"><use href="#awan-larat"/></svg>
+      <svg class="hero-corner hc-tr" aria-hidden="true"><use href="#awan-larat"/></svg>
       <div class="container hero-inner">
         <div class="hero-text">
           <span class="pill reveal"><span class="dot"></span> PT Cendekia Gurindam Bertuah · Tim IT Ahli</span>
@@ -67,6 +114,8 @@
 
         <div class="hero-visual reveal">
           <div class="code-window tilt">
+            <svg class="cw-orn o-tl" aria-hidden="true"><use href="#awan-larat"/></svg>
+            <svg class="cw-orn o-br" aria-hidden="true"><use href="#awan-larat"/></svg>
             <div class="cw-head">
               <span class="d r"></span><span class="d y"></span><span class="d g"></span>
               <span class="cw-title">cendekia-bertuah/services.ts</span>
@@ -108,11 +157,19 @@
         </div>
       </div>
 
+      <!-- Siluet Rumah Melayu -->
+      <div class="skyline" aria-hidden="true">
+        <svg class="rm rm-1"><use href="#rumah-melayu"/></svg>
+        <svg class="rm rm-2"><use href="#rumah-melayu"/></svg>
+        <svg class="rm rm-3"><use href="#rumah-melayu"/></svg>
+        <svg class="rm rm-4"><use href="#rumah-melayu"/></svg>
+      </div>
+      <div class="rebung" aria-hidden="true"></div>
       <!-- marquee -->
       <div class="marquee">
         <div class="marquee-track">
-          <span>Website &amp; Software</span><span>✦</span><span>AI &amp; Machine Learning</span><span>✦</span><span>Analisis Data</span><span>✦</span><span>Desain Grafis</span><span>✦</span><span>Video Editing</span><span>✦</span><span>Bimbingan Skripsi</span><span>✦</span><span>Tugas IT &amp; Coding</span><span>✦</span><span>Pelatihan IT Professional</span><span>✦</span>
-          <span>Website &amp; Software</span><span>✦</span><span>AI &amp; Machine Learning</span><span>✦</span><span>Analisis Data</span><span>✦</span><span>Desain Grafis</span><span>✦</span><span>Video Editing</span><span>✦</span><span>Bimbingan Skripsi</span><span>✦</span><span>Tugas IT &amp; Coding</span><span>✦</span><span>Pelatihan IT Professional</span><span>✦</span>
+          <span>Website &amp; Software</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>AI &amp; Machine Learning</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Analisis Data</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Desain Grafis</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Video Editing</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Bimbingan Skripsi</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Tugas IT &amp; Coding</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Pelatihan IT Professional</span><span><svg class="tp"><use href="#tampuk"/></svg></span>
+          <span>Website &amp; Software</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>AI &amp; Machine Learning</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Analisis Data</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Desain Grafis</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Video Editing</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Bimbingan Skripsi</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Tugas IT &amp; Coding</span><span><svg class="tp"><use href="#tampuk"/></svg></span><span>Pelatihan IT Professional</span><span><svg class="tp"><use href="#tampuk"/></svg></span>
         </div>
       </div>
     </section>
@@ -126,6 +183,10 @@
           <p>Semua kebutuhan digital, akademik IT, kreatif, hingga pelatihan profesional dalam satu tim ahli.</p>
         </div>
         <div class="checklist-banner reveal">
+          <svg class="cb-orn c-tl" aria-hidden="true"><use href="#awan-larat"/></svg>
+          <svg class="cb-orn c-tr" aria-hidden="true"><use href="#awan-larat"/></svg>
+          <svg class="cb-orn c-bl" aria-hidden="true"><use href="#awan-larat"/></svg>
+          <svg class="cb-orn c-br" aria-hidden="true"><use href="#awan-larat"/></svg>
           <div class="cb-item"><span class="cb-check">✓</span><span>Jasa Pengembangan Website &amp; Software</span></div>
           <div class="cb-item"><span class="cb-check">✓</span><span>Pengerjaan Tugas IT &amp; Coding</span></div>
           <div class="cb-item"><span class="cb-check">✓</span><span>Desain Grafis &amp; Video Editing</span></div>
@@ -138,6 +199,22 @@
           <a href="https://wa.me/6282283155151" target="_blank" rel="noopener" class="btn btn-gold">Chat WhatsApp: +62 822-8315-5151</a>
         </div>
       </div>
+    </section>
+
+    <!-- GURINDAM -->
+    <section class="gurindam-band">
+      <div class="rebung" aria-hidden="true"></div>
+      <div class="container gurindam-inner reveal">
+        <svg class="g-orn g-tl" aria-hidden="true"><use href="#awan-larat"/></svg>
+        <svg class="g-orn g-tr" aria-hidden="true"><use href="#awan-larat"/></svg>
+        <svg class="g-tampuk" aria-hidden="true"><use href="#tampuk"/></svg>
+        <blockquote>
+          <p>Jika hendak mengenal orang yang berbangsa,<br />lihat kepada budi dan bahasa.</p>
+          <p>Jika hendak mengenal orang yang berilmu,<br />bertanya dan belajar tiadalah jemu.</p>
+        </blockquote>
+        <cite>— Gurindam Dua Belas, Pasal Kelima · Raja Ali Haji</cite>
+      </div>
+      <div class="rebung flip" aria-hidden="true"></div>
     </section>
   </div>
 
@@ -213,11 +290,11 @@
           <p>Anda cukup sampaikan ide atau kebutuhan Anda — kami tangani sisanya langkah demi langkah.</p>
         </div>
         <div class="steps">
-          <div class="step reveal"><span class="step-no">01</span><h4>Sampaikan Ide</h4><p>Ceritakan ide bisnis, proyek, skripsi, atau kebutuhan pelatihan Anda via WhatsApp.</p></div>
-          <div class="step reveal"><span class="step-no">02</span><h4>Perencanaan</h4><p>Kami susun solusi teknis, alur kerja, dan jadwal pengerjaan yang jelas.</p></div>
-          <div class="step reveal"><span class="step-no">03</span><h4>Eksekusi</h4><p>Tim IT kami mengerjakan desain, koding, sistem, atau analisis data dengan teliti.</p></div>
-          <div class="step reveal"><span class="step-no">04</span><h4>Review</h4><p>Anda meninjau hasil pengerjaan dan memberi masukan sebelum serah terima.</p></div>
-          <div class="step reveal"><span class="step-no">05</span><h4>Serah Terima</h4><p>Hasil akhir siap digunakan untuk bisnis, tugas akhir, maupun pengembangan skill Anda.</p></div>
+          <div class="step reveal"><span class="step-no" data-n="01"></span><h4>Sampaikan Ide</h4><p>Ceritakan ide bisnis, proyek, skripsi, atau kebutuhan pelatihan Anda via WhatsApp.</p></div>
+          <div class="step reveal"><span class="step-no" data-n="02"></span><h4>Perencanaan</h4><p>Kami susun solusi teknis, alur kerja, dan jadwal pengerjaan yang jelas.</p></div>
+          <div class="step reveal"><span class="step-no" data-n="03"></span><h4>Eksekusi</h4><p>Tim IT kami mengerjakan desain, koding, sistem, atau analisis data dengan teliti.</p></div>
+          <div class="step reveal"><span class="step-no" data-n="04"></span><h4>Review</h4><p>Anda meninjau hasil pengerjaan dan memberi masukan sebelum serah terima.</p></div>
+          <div class="step reveal"><span class="step-no" data-n="05"></span><h4>Serah Terima</h4><p>Hasil akhir siap digunakan untuk bisnis, tugas akhir, maupun pengembangan skill Anda.</p></div>
         </div>
       </div>
     </section>
@@ -306,7 +383,7 @@
     <div class="container footer-inner">
       <div class="f-brand">
         <a href="#beranda" data-page="beranda" class="logo">
-          <span class="logo-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4 6 10v12l10 6 10-6V10L16 4Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M11 13l5 3 5-3M16 16v7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="logo-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 9C14 6 11.5 4.5 8 4M16 9c2-3 4.5-4.5 8-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 21 16 10l11 11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20v7h14v-7" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 15l2 2-2 2-2-2z" fill="currentColor"/></svg></span>
           <span class="logo-text">Cendekia<b>Bertuah</b></span>
         </a>
         <p>PT Cendekia Gurindam Bertuah — ciptakan bisnis online profesional dan wujudkan solusi teknologi Anda bersama tim IT kami yang ahli.</p>

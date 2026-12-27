@@ -133,7 +133,7 @@ document.getElementById('filters').addEventListener('click', e => {
 // Terminal animation
 const term = document.getElementById('terminal');
 const lines = [
-  ['<span class="p">➜</span> <span class="hi">~/proyek-anda</span> npm create gurindam-app', 600],
+  ['<span class="p">➜</span> <span class="hi">~/proyek-anda</span> npm create cendekia-app', 600],
   ['<span class="mu">✔ Menganalisis kebutuhan bisnis...</span>', 500],
   ['<span class="mu">✔ Merancang UI/UX modern...</span>', 500],
   ['<span class="mu">✔ Membangun frontend & backend...</span>', 500],

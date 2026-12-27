@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gurindam Cendekia Bertuah — Jasa Pembuatan Website & Solusi Teknologi</title>
+  <meta name="description" content="Gurindam Cendekia Bertuah: jasa pembuatan website, aplikasi web, dan solusi teknologi digital untuk bisnis Anda." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#beranda" class="logo" data-page="beranda">
+        <span class="logo-mark">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M11 9 4 16l7 7M21 9l7 7-7 7M18 6l-4 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="logo-text">Gurindam<b>Cendekia</b></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda" data-page="beranda" class="active">Beranda</a>
+        <a href="#layanan" data-page="layanan">Layanan</a>
+        <a href="#proses" data-page="proses">Proses</a>
+        <a href="#portfolio" data-page="portfolio">Portfolio</a>
+        <a href="#harga" data-page="harga">Harga</a>
+        <a href="#faq" data-page="faq">FAQ</a>
+        <a href="#kontak" data-page="kontak" class="btn btn-primary btn-sm nav-cta-mobile">Konsultasi Gratis</a>
+      </nav>
+      <a href="#kontak" data-page="kontak" class="btn btn-primary btn-sm nav-cta">Konsultasi Gratis</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="pages">
+  <!-- PAGE: BERANDA -->
+  <div class="page active" data-page-view="beranda">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="pill reveal"><span class="dot"></span> Tersedia untuk proyek baru · 2027</span>
+        <h1 class="reveal">Kami Membangun <span class="gradient-text">Website & Aplikasi</span> yang Menumbuhkan Bisnis Anda</h1>
+        <p class="lead reveal">Dari landing page hingga sistem enterprise — kami merancang, mengembangkan, dan merawat produk digital yang cepat, aman, dan memukau. <span class="typed-wrap">Spesialis <span id="typed" class="typed"></span><span class="caret">|</span></span></p>
+        <div class="hero-actions reveal">
+          <a href="#kontak" data-page="kontak" class="btn btn-primary">Mulai Proyek
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#portfolio" data-page="portfolio" class="btn btn-ghost">Lihat Portfolio</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div><strong data-count="150">0</strong><span>+ Proyek Selesai</span></div>
+          <div><strong data-count="98">0</strong><span>% Klien Puas</span></div>
+          <div><strong data-count="8">0</strong><span>+ Tahun Pengalaman</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="code-window tilt">
+          <div class="cw-head">
+            <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+            <span class="cw-title">app/launch.ts</span>
+          </div>
+<pre class="cw-body"><code><span class="c">// Wujudkan ide Anda jadi produk digital</span>
+<span class="k">import</span> { <span class="f">Website</span>, <span class="f">Growth</span> } <span class="k">from</span> <span class="s">'@gurindam/core'</span>;
+
+<span class="k">const</span> <span class="v">project</span> = <span class="k">new</span> <span class="f">Website</span>({
+  design:   <span class="s">'modern & responsif'</span>,
+  speed:    <span class="n">100</span>,      <span class="c">// skor Lighthouse</span>
+  seo:      <span class="k">true</span>,
+  security: <span class="s">'enterprise-grade'</span>,
+});
+
+<span class="k">await</span> <span class="v">project</span>.<span class="f">launch</span>();
+<span class="f">Growth</span>.<span class="f">start</span>(<span class="s">'🚀 bisnis Anda'</span>);<span class="cursor"></span></code></pre>
+        </div>
+
+        <div class="float-card fc-1">
+          <div class="fc-icon green">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div><b>Deploy Berhasil</b><small>production · 1.2s</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <div class="score-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" class="ring-bg"/><circle cx="18" cy="18" r="15.9" class="ring-fg"/></svg><span>100</span></div>
+          <div><b>Performance</b><small>Lighthouse Score</small></div>
+        </div>
+        <div class="float-card fc-3">
+          <div class="bars"><i></i><i></i><i></i><i></i><i></i></div>
+          <div><b>+320%</b><small>Traffic organik</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- tech marquee -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>React</span><span>Next.js</span><span>Vue</span><span>Laravel</span><span>Node.js</span><span>TypeScript</span><span>Tailwind</span><span>Flutter</span><span>PostgreSQL</span><span>Docker</span><span>AWS</span><span>Google Cloud</span>
+        <span>React</span><span>Next.js</span><span>Vue</span><span>Laravel</span><span>Node.js</span><span>TypeScript</span><span>Tailwind</span><span>Flutter</span><span>PostgreSQL</span><span>Docker</span><span>AWS</span><span>Google Cloud</span>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- PAGE: LAYANAN -->
+  <div class="page" data-page-view="layanan">
+  <!-- LAYANAN -->
+  <section class="section page-section" id="layanan">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">// Layanan Kami</span>
+        <h2>Solusi Digital <span class="gradient-text">End-to-End</span></h2>
+        <p>Satu tim untuk seluruh kebutuhan teknologi Anda — dari strategi, desain, hingga pengembangan dan pemeliharaan.</p>
+      </div>
+
+      <div class="services">
+        <article class="card service reveal">
+          <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 8h18M8 21h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Website Company Profile</h3>
+          <p>Website profesional yang membangun kredibilitas dan mengubah pengunjung menjadi pelanggan.</p>
+          <ul><li>Desain custom</li><li>SEO-ready</li><li>CMS mudah</li></ul>
+        </article>
+        <article class="card service reveal">
+          <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+          <h3>Aplikasi Web Custom</h3>
+          <p>Sistem informasi, dashboard, ERP, dan SaaS yang dibangun sesuai alur bisnis Anda.</p>
+          <ul><li>Scalable</li><li>Multi-role</li><li>API integrasi</li></ul>
+        </article>
+        <article class="card service featured reveal">
+          <span class="tag">Terpopuler</span>
+          <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M6 6h15l-1.5 9h-12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.4" fill="currentColor"/><circle cx="18" cy="20" r="1.4" fill="currentColor"/><path d="M6 6 5 3H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Toko Online / E-Commerce</h3>
+          <p>Platform jualan online lengkap dengan payment gateway, ongkir otomatis, dan manajemen stok.</p>
+          <ul><li>Payment gateway</li><li>Ongkir otomatis</li><li>Laporan penjualan</li></ul>
+        </article>
+        <article class="card service reveal">
+          <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="7" y="2" width="10" height="20" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Mobile App</h3>
+          <p>Aplikasi Android & iOS performa tinggi dengan satu codebase menggunakan Flutter / React Native.</p>
+          <ul><li>Cross-platform</li><li>Push notification</li><li>Offline mode</li></ul>
+        </article>
+        <article class="card service reveal">
+          <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>UI/UX Design</h3>
+          <p>Riset pengguna, wireframe, hingga prototipe interaktif yang intuitif dan memanjakan mata.</p>
+          <ul><li>Design system</li><li>Prototype Figma</li><li>Usability test</li></ul>
+        </article>
+        <article class="card service reveal">
+          <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.6-1.5A4.5 4.5 0 0 1 17.5 18z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Cloud & Maintenance</h3>
+          <p>Hosting, server, backup, monitoring 24/7 dan update keamanan agar sistem selalu prima.</p>
+          <ul><li>Uptime 99.9%</li><li>Backup harian</li><li>Support 24/7</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- PAGE: PROSES -->
+  <div class="page" data-page-view="proses">
+  <!-- PROSES -->
+  <section class="section page-section" id="proses">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">// Cara Kami Bekerja</span>
+        <h2>Proses yang <span class="gradient-text">Transparan</span> & Terukur</h2>
+        <p>Metodologi agile memastikan Anda selalu tahu progres proyek di setiap tahap.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-no">01</span><h4>Discovery</h4><p>Diskusi kebutuhan, tujuan bisnis, dan riset kompetitor.</p></div>
+        <div class="step reveal"><span class="step-no">02</span><h4>Design</h4><p>Wireframe & desain UI yang disetujui bersama sebelum coding.</p></div>
+        <div class="step reveal"><span class="step-no">03</span><h4>Development</h4><p>Pengembangan per sprint dengan demo progres mingguan.</p></div>
+        <div class="step reveal"><span class="step-no">04</span><h4>Testing</h4><p>QA menyeluruh: fungsi, performa, keamanan, & responsif.</p></div>
+        <div class="step reveal"><span class="step-no">05</span><h4>Launch & Support</h4><p>Go-live, pelatihan, dan dukungan teknis berkelanjutan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KENAPA KAMI -->
+  <section class="section">
+    <div class="container why">
+      <div class="why-text reveal">
+        <span class="eyebrow">// Kenapa Kami</span>
+        <h2>Partner Teknologi yang <span class="gradient-text">Bisa Diandalkan</span></h2>
+        <p>Kami bukan sekadar vendor — kami adalah tim yang ikut memikirkan pertumbuhan bisnis Anda.</p>
+        <div class="why-list">
+          <div><span class="wi">⚡</span><div><b>Performa Super Cepat</b><p>Optimasi Core Web Vitals untuk loading di bawah 2 detik.</p></div></div>
+          <div><span class="wi">🔒</span><div><b>Keamanan Terjamin</b><p>SSL, proteksi OWASP, dan audit keamanan rutin.</p></div></div>
+          <div><span class="wi">🤝</span><div><b>Garansi & Support</b><p>Garansi bug gratis dan tim support yang responsif.</p></div></div>
+          <div><span class="wi">💰</span><div><b>Harga Transparan</b><p>Tanpa biaya tersembunyi, cicilan pembayaran tersedia.</p></div></div>
+        </div>
+      </div>
+      <div class="why-visual reveal">
+        <div class="terminal">
+          <div class="cw-head"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="cw-title">terminal — zsh</span></div>
+          <div class="term-body" id="terminal"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- PAGE: PORTFOLIO -->
+  <div class="page" data-page-view="portfolio">
+  <!-- PORTFOLIO -->
+  <section class="section page-section" id="portfolio">
+    <div class="container">
+      <div class="section-head row reveal">
+        <div>
+          <span class="eyebrow">// Portfolio</span>
+          <h2>Karya yang Kami <span class="gradient-text">Banggakan</span></h2>
+        </div>
+        <div class="filters" id="filters">
+          <button class="active" data-filter="all">Semua</button>
+          <button data-filter="web">Website</button>
+          <button data-filter="app">Aplikasi</button>
+          <button data-filter="shop">E-Commerce</button>
+        </div>
+      </div>
+
+      <div class="portfolio">
+        <a class="work reveal" data-cat="web">
+          <div class="mock m1"><div class="mock-bar"></div><div class="mock-hero"></div><div class="mock-row"><i></i><i></i><i></i></div></div>
+          <div class="work-info"><span>Company Profile</span><h4>Nusantara Logistics</h4></div>
+        </a>
+        <a class="work reveal" data-cat="app">
+          <div class="mock m2"><div class="mock-side"></div><div class="mock-dash"><i></i><i></i><i></i><b></b></div></div>
+          <div class="work-info"><span>Dashboard SaaS</span><h4>FinTrack Analytics</h4></div>
+        </a>
+        <a class="work reveal" data-cat="shop">
+          <div class="mock m3"><div class="mock-bar"></div><div class="mock-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="work-info"><span>E-Commerce</span><h4>Batik Riau Store</h4></div>
+        </a>
+        <a class="work reveal" data-cat="app">
+          <div class="mock m4"><div class="mock-phone"><i></i><i></i><i></i></div><div class="mock-phone p2"><i></i><i></i><i></i></div></div>
+          <div class="work-info"><span>Mobile App</span><h4>SehatKu Klinik</h4></div>
+        </a>
+        <a class="work reveal" data-cat="web">
+          <div class="mock m5"><div class="mock-bar"></div><div class="mock-split"><i></i><b></b></div></div>
+          <div class="work-info"><span>Landing Page</span><h4>EduPintar Academy</h4></div>
+        </a>
+        <a class="work reveal" data-cat="shop">
+          <div class="mock m6"><div class="mock-bar"></div><div class="mock-hero"></div><div class="mock-row"><i></i><i></i><i></i></div></div>
+          <div class="work-info"><span>Marketplace</span><h4>Kopi Melayu Co.</h4></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">// Testimoni</span>
+        <h2>Apa Kata <span class="gradient-text">Klien Kami</span></h2>
+      </div>
+      <div class="testimonials">
+        <figure class="card testi reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Website baru kami meningkatkan leads hingga 3x lipat dalam 2 bulan. Timnya sangat komunikatif dan detail."</blockquote>
+          <figcaption><span class="avatar a1">RA</span><div><b>Rizky Aditya</b><small>CEO, Nusantara Logistics</small></div></figcaption>
+        </figure>
+        <figure class="card testi reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Sistem dashboard yang dibangun benar-benar memudahkan operasional. Deliver tepat waktu, hasilnya melebihi ekspektasi!"</blockquote>
+          <figcaption><span class="avatar a2">SN</span><div><b>Siti Nurhaliza</b><small>COO, FinTrack</small></div></figcaption>
+        </figure>
+        <figure class="card testi reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Toko online kami sekarang jauh lebih cepat dan penjualan naik signifikan. Support-nya juga cepat tanggap."</blockquote>
+          <figcaption><span class="avatar a3">HM</span><div><b>Hendra Maulana</b><small>Owner, Batik Riau Store</small></div></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- PAGE: HARGA -->
+  <div class="page" data-page-view="harga">
+  <!-- HARGA -->
+  <section class="section page-section" id="harga">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">// Paket Harga</span>
+        <h2>Investasi yang <span class="gradient-text">Sepadan</span></h2>
+        <p>Pilih paket sesuai kebutuhan, atau hubungi kami untuk penawaran custom.</p>
+      </div>
+      <div class="pricing">
+        <div class="card price reveal">
+          <h4>Starter</h4>
+          <p class="p-desc">Untuk UMKM & personal branding</p>
+          <div class="amount"><small>Rp</small>2,5<span>jt</span></div>
+          <ul>
+            <li>Landing page 1 halaman</li><li>Desain responsif</li><li>Domain & hosting 1 tahun</li><li>SEO dasar</li><li>Garansi 1 bulan</li>
+          </ul>
+          <a href="#kontak" data-page="kontak" class="btn btn-ghost w-full">Pilih Paket</a>
+        </div>
+        <div class="card price popular reveal">
+          <span class="tag">Paling Laris</span>
+          <h4>Business</h4>
+          <p class="p-desc">Untuk perusahaan yang ingin tumbuh</p>
+          <div class="amount"><small>Rp</small>7,5<span>jt</span></div>
+          <ul>
+            <li>Hingga 10 halaman</li><li>CMS admin panel</li><li>Integrasi WhatsApp & Maps</li><li>SEO lanjutan + Analytics</li><li>Email bisnis</li><li>Garansi 3 bulan</li>
+          </ul>
+          <a href="#kontak" data-page="kontak" class="btn btn-primary w-full">Pilih Paket</a>
+        </div>
+        <div class="card price reveal">
+          <h4>Enterprise</h4>
+          <p class="p-desc">Sistem & aplikasi custom</p>
+          <div class="amount custom">Custom</div>
+          <ul>
+            <li>Aplikasi web / mobile</li><li>Arsitektur scalable</li><li>Integrasi API pihak ketiga</li><li>Dedicated project manager</li><li>SLA & support 24/7</li>
+          </ul>
+          <a href="#kontak" data-page="kontak" class="btn btn-ghost w-full">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- PAGE: FAQ -->
+  <div class="page" data-page-view="faq">
+  <!-- FAQ -->
+  <section class="section page-section" id="faq">
+    <div class="container faq-wrap">
+      <div class="section-head left reveal">
+        <span class="eyebrow">// FAQ</span>
+        <h2>Pertanyaan yang <span class="gradient-text">Sering Diajukan</span></h2>
+        <p>Tidak menemukan jawaban? Hubungi tim kami kapan saja.</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open><summary>Berapa lama waktu pengerjaan website?</summary><p>Landing page 5–7 hari kerja, company profile 2–3 minggu, dan aplikasi custom 1–3 bulan tergantung kompleksitas.</p></details>
+        <details class="reveal"><summary>Apakah saya bisa mengelola konten sendiri?</summary><p>Tentu. Kami menyediakan panel admin (CMS) yang mudah digunakan serta pelatihan gratis.</p></details>
+        <details class="reveal"><summary>Bagaimana sistem pembayarannya?</summary><p>Pembayaran bertahap: 50% DP di awal, 50% setelah website selesai dan disetujui. Cicilan tersedia untuk paket tertentu.</p></details>
+        <details class="reveal"><summary>Apakah ada garansi setelah website jadi?</summary><p>Ya, setiap paket mendapat garansi perbaikan bug gratis 1–3 bulan dan opsi maintenance bulanan.</p></details>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- PAGE: KONTAK -->
+  <div class="page" data-page-view="kontak">
+  <!-- CTA / KONTAK -->
+  <section class="section page-section" id="kontak">
+    <div class="container">
+      <div class="cta reveal">
+        <div class="cta-text">
+          <h2>Siap Membawa Bisnis Anda ke Level Berikutnya?</h2>
+          <p>Ceritakan ide Anda. Konsultasi gratis, tanpa komitmen — kami balas dalam 1×24 jam.</p>
+          <div class="contact-info">
+            <span>📍 Pekanbaru, Riau</span>
+            <span>✉️ hello@gurindamcendekia.id</span>
+            <span>📞 +62 812-0000-0000</span>
+          </div>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" placeholder="Nama lengkap" required />
+          <input type="email" placeholder="Email bisnis" required />
+          <select required>
+            <option value="" disabled selected>Jenis layanan</option>
+            <option>Website Company Profile</option><option>Aplikasi Web Custom</option><option>E-Commerce</option><option>Mobile App</option><option>Lainnya</option>
+          </select>
+          <textarea rows="3" placeholder="Ceritakan singkat proyek Anda"></textarea>
+          <button class="btn btn-light w-full" type="submit">Kirim Pesan 🚀</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="f-brand">
+        <a href="#beranda" data-page="beranda" class="logo">
+          <span class="logo-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M11 9 4 16l7 7M21 9l7 7-7 7M18 6l-4 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="logo-text">Gurindam<b>Cendekia</b></span>
+        </a>
+        <p>PT Gurindam Cendekia Bertuah — mitra teknologi untuk membangun website, aplikasi, dan transformasi digital bisnis Indonesia.</p>
+      </div>
+      <div><h5>Layanan</h5><a href="#layanan" data-page="layanan">Website</a><a href="#layanan" data-page="layanan">Aplikasi Web</a><a href="#layanan" data-page="layanan">E-Commerce</a><a href="#layanan" data-page="layanan">Mobile App</a></div>
+      <div><h5>Perusahaan</h5><a href="#proses" data-page="proses">Proses</a><a href="#portfolio" data-page="portfolio">Portfolio</a><a href="#harga" data-page="harga">Harga</a><a href="#faq" data-page="faq">FAQ</a></div>
+      <div><h5>Ikuti Kami</h5><a href="#kontak" data-page="kontak">Hubungi Kami</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">GitHub</a></div>
+    </div>
+    <div class="container copy">© <span id="year"></span> PT Gurindam Cendekia Bertuah. Dibuat dengan ❤️ & &lt;code/&gt;.</div>
+  </footer>
+
+  <div class="toast" id="toast">✅ Terima kasih! Pesan Anda telah terkirim.</div>
+  <script src="script.js"></script>
+</body>
+</html>

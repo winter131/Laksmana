@@ -140,7 +140,7 @@ document.getElementById('ctaForm').addEventListener('submit', e => {
   const name = document.getElementById('fName').value.trim();
   const service = document.getElementById('fService').value;
   const msg = document.getElementById('fMsg').value.trim();
-  const text = `Halo PT Cendekia Bertuah Gurindam, saya ${name}.\n\nLayanan: ${service}\nPesan: ${msg}`;
+  const text = `Halo PT Cendekia Gurindam Bertuah, saya ${name}.\n\nLayanan: ${service}\nPesan: ${msg}`;
   window.open(`https://wa.me/6282283155151?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
   e.target.reset();
   toast.classList.add('show');
